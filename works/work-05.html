@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ニワカグからはじめるまちの使い方 | studioHAW/U</title>
+<meta name="description" content="studioHAW/U の実績:日光市今市U35実践アイデアコンペ 優秀賞「ニワカグからはじめるまちの使い方」">
+<link rel="canonical" href="https://studiohawu.com/works/work-05.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#EDEAE3;
+    --ink:#17181A;
+    --blueprint:#2B4C7E;
+    --steel:#8B8D89;
+    --oak:#B08252;
+    --white:#FFFFFF;
+    --line: rgba(23,24,26,0.18);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Zen Kaku Gothic New', sans-serif;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit; text-decoration:none;}
+  img{display:block; width:100%; height:100%; object-fit:cover;}
+  :focus-visible{ outline:2px solid var(--blueprint); outline-offset:3px; }
+  .mono{ font-family:'IBM Plex Mono', monospace; letter-spacing:0.02em; }
+  .wrap{ max-width:1180px; margin:0 auto; padding:0 32px; }
+
+  header{
+    position:sticky;
+    top:0; left:0; right:0;
+    z-index:50;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:24px 32px;
+    background:var(--paper);
+    border-bottom:1px solid var(--line);
+  }
+  header .logo{ display:flex; align-items:center; font-weight:700; font-size:15px; letter-spacing:0.06em; }
+  header .logo img{ display:block; width:40px; height:40px; border-radius:50%; object-fit:cover; }
+  header nav{ display:flex; gap:28px; }
+  header nav a{
+    font-size:13px;
+    font-family:'IBM Plex Mono', monospace;
+    letter-spacing:0.03em;
+  }
+  header nav a:hover{ color:var(--blueprint); }
+
+  .back-row{ padding:40px 0 0; }
+  .back-row a{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    color:var(--steel);
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+  }
+  .back-row a:hover{ color:var(--blueprint); }
+
+  .project-head{
+    padding:32px 0 48px;
+    border-bottom:1px solid var(--line);
+    margin-bottom:56px;
+  }
+  .project-head .num{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    color:var(--blueprint);
+    margin-bottom:14px;
+    display:block;
+  }
+  .project-head h1{
+    font-size:clamp(28px, 5vw, 48px);
+    font-weight:300;
+    letter-spacing:0.01em;
+  }
+  .project-head .year{
+    margin-top:16px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+    color:var(--steel);
+  }
+
+  .project-hero{
+    position:relative;
+    aspect-ratio:16/9;
+    overflow:hidden;
+    background:var(--ink);
+    margin-bottom:56px;
+  }
+  .project-hero .hero-slider{
+    position:absolute; inset:0;
+    overflow:hidden;
+  }
+  .project-hero .hero-slider-track{
+    display:flex;
+    height:100%;
+    transition:transform 1s cubic-bezier(.2,.8,.2,1);
+  }
+  .project-hero .hero-slide{
+    height:100%;
+    flex-shrink:0;
+  }
+
+  .board{ margin-bottom:56px; }
+  .board img{ width:100%; height:auto; }
+  .project-video{ display:flex; justify-content:center; margin-bottom:56px; }
+  .project-video video{ display:block; width:auto; max-width:100%; height:min(80vh, 720px); aspect-ratio:9/16; background:var(--ink); object-fit:contain; }
+
+  .project-body{
+    display:grid;
+    grid-template-columns:1.1fr 0.9fr;
+    gap:72px;
+    padding-bottom:120px;
+  }
+  .project-body p{ font-size:16px; max-width:56ch; }
+  .project-body p + p{ margin-top:18px; }
+  .project-body .body-heading{
+    font-size:24px;
+    font-weight:500;
+    letter-spacing:0.01em;
+    margin-bottom:20px;
+  }
+
+  .spec-list{ border-top:1px solid var(--line); }
+  .spec-row{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    border-bottom:1px solid var(--line);
+    padding:16px 0;
+    font-size:14px;
+  }
+  .spec-row dt{ font-family:'IBM Plex Mono', monospace; color:var(--steel); }
+  .spec-row dd{ text-align:right; }
+
+  footer{
+    padding:28px 32px;
+    display:flex;
+    justify-content:space-between;
+    background:var(--ink);
+    color:var(--steel);
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    letter-spacing:0.04em;
+  }
+
+  @media (max-width: 860px){
+    header nav{ display:none; }
+    .project-body{ grid-template-columns:1fr; gap:40px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="../index.html"><img src="../logo.png" alt="studioHAW/U"></a>
+  <nav>
+    <a href="../index.html#about">ABOUT</a>
+    <a href="../index.html#works">WORKS</a>
+    <a href="../index.html#services">SERVICE</a>
+    <a href="../members.html">MEMBERS</a>
+    <a href="../index.html#contact">CONTACT</a>
+  </nav>
+</header>
+
+<div class="wrap">
+  <div class="back-row">
+    <a href="../index.html#works">&larr; WORKSに戻る</a>
+  </div>
+
+  <div class="project-head">
+    <span class="num mono">WORK 05</span>
+    <h1>ニワカグからはじめるまちの使い方</h1>
+    <div class="year">2026</div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="board">
+    <img src="../photo/work-05/board.jpg" alt="ニワカグからはじめるまちの使い方 提案ボード">
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="project-body">
+    <div>
+      <h2 class="body-heading">点の賑わいを、面へ広げる</h2>
+      <p>日光市今市U35実践アイデアコンペにて優秀賞をいただいた提案。</p>
+      <p>宿場町として栄えた今市には、当時の軸線とともに、祭りや店の営み、まちづくりのプレイヤーが今も息づいている。一方で、車社会の中で軸どうしの行き来は薄れ、賑わいは点のままにとどまっている。</p>
+      <p>本提案では、ふたつの手法を組み合わせる。①「HUB」で新しい賑わいを生む(0→1)。三叉路の対象敷地に段階的に建ち、人が集まる広場と拠点をつくる。②「ニワカグ」で今ある賑わいをつなげる(1→100)。だれもが持ち運べる規格什器がHUBとまちを巡り、点在する賑わいを線でつなぎ、面へと広げていく。</p>
+      <p>住民や店の人も、使う人・貸す人・直す人として少しずつ運営に加わり、今市を住民の手で自分ごととして使いこなしていく提案である。</p>
+    </div>
+    <dl class="spec-list">
+      <div class="spec-row"><dt>AWARD</dt><dd>優秀賞</dd></div>
+      <div class="spec-row"><dt>COMPETITION</dt><dd>日光市今市U35実践アイデアコンペ</dd></div>
+      <div class="spec-row"><dt>LOCATION</dt><dd>日光市今市</dd></div>
+      <div class="spec-row"><dt>USE</dt><dd>まちづくり拠点・規格什器</dd></div>
+      <div class="spec-row"><dt>YEAR</dt><dd>2026年12月</dd></div>
+    </dl>
+  </div>
+</div>
+
+<footer>
+  <span>© <span id="year"></span> studioHAW/U</span>
+  <span>ARCHITECTURE / FURNITURE / RENOVATION</span>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
